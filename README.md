@@ -429,7 +429,8 @@ you don't have to. If it saves you a failed print job or two, you can support th
 work:
 
 - ☕ Buy me a coffee: https://buymeacoffee.com/byackee
-- 🔗 All my links: https://linktr.ee/byackee
+- 🌐 All my projects & links: https://byackee.github.io/
+- 💎 Crypto (EVM — ETH, Base, Polygon, Arbitrum, BNB): `0x7f57f6ad25c501deb2fcaca863264f593efe31d8`
 
 Opening an issue with your printer's diagnostics helps just as much — every report
 makes the next model work out of the box. Thank you for using it, and for every bit
